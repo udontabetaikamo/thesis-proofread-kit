@@ -1,0 +1,6 @@
+添削/
+*.pdf
+*.docx
+*.doc
+__pycache__/
+.DS_Store
